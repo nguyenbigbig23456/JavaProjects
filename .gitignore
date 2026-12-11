@@ -1,0 +1,30 @@
+# Dependencies & build outputs
+vendor/
+node_modules/
+target/
+build/
+out/
+bin/
+*.class
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+
+# Large archives & installers (>50MB)
+*.zip
+*.rar
+*.7z
+*.exe
+*.msi
+*.tar.gz
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+*.log
+.idea/
